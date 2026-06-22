@@ -28,7 +28,7 @@ export const InstallScene: React.FC = () => {
 			background: 'linear-gradient(180deg, #0b0f1a 0%, #1a1033 100%)',
 			padding: 80,
 			color: 'white',
-			fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
+			fontFamily: 'Noto Sans SC, ui-monospace, SFMono-Regular, Menlo, monospace',
 		}}>
 			<div style={{
 				opacity: titleIn,

@@ -22,7 +22,7 @@ import {OutroScene} from './scenes/OutroScene';
 
 export const HermesAgentVideo: React.FC = () => {
 	return (
-		<AbsoluteFill style={{background: '#0b0f1a'}}>
+		<AbsoluteFill style={{background: '#0b0f1a', fontFamily: 'Noto Sans SC, sans-serif'}}>
 			<Series>
 				<Series.Sequence durationInFrames={300}>
 					<IntroScene />

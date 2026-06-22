@@ -19,7 +19,7 @@ export const OutroScene: React.FC = () => {
 			alignItems: 'center',
 			flexDirection: 'column',
 			color: 'white',
-			fontFamily: 'system-ui, -apple-system, sans-serif',
+			fontFamily: 'Noto Sans SC, system-ui, -apple-system, sans-serif',
 		}}>
 			<div style={{
 				opacity: titleIn,

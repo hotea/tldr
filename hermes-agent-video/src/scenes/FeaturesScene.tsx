@@ -25,7 +25,7 @@ export const FeaturesScene: React.FC = () => {
 			background: 'linear-gradient(135deg, #0b0f1a 0%, #131a2e 100%)',
 			padding: 80,
 			color: 'white',
-			fontFamily: 'system-ui, -apple-system, sans-serif',
+			fontFamily: 'Noto Sans SC, system-ui, -apple-system, sans-serif',
 		}}>
 			<div style={{
 				fontSize: 72,

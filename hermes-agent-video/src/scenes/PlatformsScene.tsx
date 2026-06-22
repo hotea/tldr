@@ -24,7 +24,7 @@ export const PlatformsScene: React.FC = () => {
 			background: 'linear-gradient(135deg, #1a1033 0%, #0b0f1a 100%)',
 			padding: 80,
 			color: 'white',
-			fontFamily: 'system-ui, -apple-system, sans-serif',
+			fontFamily: 'Noto Sans SC, system-ui, -apple-system, sans-serif',
 		}}>
 			<div style={{
 				opacity: titleIn,

@@ -24,7 +24,7 @@ export const IntroScene: React.FC = () => {
 			alignItems: 'center',
 			flexDirection: 'column',
 			color: 'white',
-			fontFamily: 'system-ui, -apple-system, sans-serif',
+			fontFamily: 'Noto Sans SC, system-ui, -apple-system, sans-serif',
 		}}>
 			<div style={{
 				transform: `translateY(${interpolate(titleIn, [0, 1], [30, 0])}px)`,
