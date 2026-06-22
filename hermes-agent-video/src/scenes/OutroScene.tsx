@@ -31,7 +31,7 @@ export const OutroScene: React.FC = () => {
 				WebkitBackgroundClip: 'text',
 				WebkitTextFillColor: 'transparent',
 				marginBottom: 20,
-			}}>Try it now ☤</div>
+			}}>立即体验 ☤</div>
 			<div style={{opacity: titleIn, fontSize: 48, color: '#cbd5e1', marginBottom: 80}}>
 				github.com/NousResearch/hermes-agent
 			</div>

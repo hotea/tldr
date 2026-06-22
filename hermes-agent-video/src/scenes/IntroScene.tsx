@@ -10,11 +10,12 @@ export const IntroScene: React.FC = () => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 
-	const titleIn = spring({frame: frame - 20, fps, config: {damping: 200}});
-	const subtitleIn = spring({frame: frame - 60, fps, config: {damping: 200}});
-	const taglineIn = spring({frame: frame - 100, fps, config: {damping: 200}});
+	const titleIn = spring({frame: frame - 40, fps, config: {damping: 200}});
+	const subtitleIn = spring({frame: frame - 100, fps, config: {damping: 200}});
+	const taglineIn = spring({frame: frame - 160, fps, config: {damping: 200}});
+	const tagsIn = spring({frame: frame - 200, fps, config: {damping: 200}});
 
-	const bgGlow = interpolate(frame, [0, 150], [0.4, 0.8]);
+	const bgGlow = interpolate(frame, [0, 300], [0.4, 0.8]);
 
 	return (
 		<AbsoluteFill style={{
@@ -28,13 +29,13 @@ export const IntroScene: React.FC = () => {
 			<div style={{
 				transform: `translateY(${interpolate(titleIn, [0, 1], [30, 0])}px)`,
 				opacity: titleIn,
-				fontSize: 220,
+				fontSize: 200,
 				fontWeight: 900,
 				letterSpacing: -6,
 				background: 'linear-gradient(180deg, #a78bfa 0%, #6366f1 50%, #22d3ee 100%)',
 				WebkitBackgroundClip: 'text',
 				WebkitTextFillColor: 'transparent',
-				marginBottom: 10,
+				marginBottom: 20,
 			}}>
 				Hermes Agent ☤
 			</div>
@@ -46,7 +47,7 @@ export const IntroScene: React.FC = () => {
 				color: '#e0e7ff',
 				marginBottom: 40,
 			}}>
-				The self-improving AI agent
+				自我进化的 AI 智能体
 			</div>
 			<div style={{
 				transform: `translateY(${interpolate(taglineIn, [0, 1], [20, 0])}px)`,
@@ -57,16 +58,16 @@ export const IntroScene: React.FC = () => {
 				textAlign: 'center',
 				lineHeight: 1.5,
 			}}>
-				Built by Nous Research · Skills · Memory · MCP · Runs anywhere
+				Nous Research 出品 · 技能系统 · 记忆能力 · MCP协议 · 跨平台运行
 			</div>
 			<div style={{
 				position: 'absolute',
 				bottom: 80,
 				display: 'flex',
 				gap: 40,
-				opacity: taglineIn,
+				opacity: tagsIn,
 			}}>
-				{['Python', 'TypeScript', 'MCP', 'Skills', 'Cron', 'Gateway'].map((tag, i) => (
+				{['Python', 'TypeScript', 'MCP', '技能', '定时任务', '消息网关'].map((tag, i) => (
 					<div key={tag} style={{
 						padding: '16px 36px',
 						border: '2px solid rgba(147, 197, 253, 0.3)',

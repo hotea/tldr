@@ -7,14 +7,14 @@ import {
 } from 'remotion';
 
 const commands = [
-	{cmd: 'hermes', desc: 'Start the interactive terminal UI.'},
-	{cmd: 'hermes model', desc: 'Pick your LLM provider and model.'},
-	{cmd: 'hermes tools', desc: 'Enable or disable tool sets.'},
-	{cmd: 'hermes gateway', desc: 'Start the messaging gateway (Telegram, Discord, Slack, …).'},
-	{cmd: 'hermes setup', desc: 'Run the full setup wizard — configures everything.'},
-	{cmd: 'hermes setup --portal', desc: 'One command. Nous Portal for model + web search + image gen + TTS + cloud browser.'},
-	{cmd: 'hermes update', desc: 'Update to the latest version.'},
-	{cmd: 'hermes doctor', desc: 'Diagnose issues and verify the install.'},
+	{cmd: 'hermes', desc: '启动交互式终端界面。'},
+	{cmd: 'hermes model', desc: '选择你的 LLM 服务商和模型。'},
+	{cmd: 'hermes tools', desc: '启用或禁用工具集。'},
+	{cmd: 'hermes gateway', desc: '启动消息网关 (Telegram、Discord、Slack...)。'},
+	{cmd: 'hermes setup', desc: '运行完整设置向导 — 配置所有内容。'},
+	{cmd: 'hermes setup --portal', desc: '一键命令。Nous Portal 提供模型+网页搜索+图片生成+语音合成+云端浏览器。'},
+	{cmd: 'hermes update', desc: '更新到最新版本。'},
+	{cmd: 'hermes doctor', desc: '诊断问题并验证安装。'},
 ];
 
 export const UsageScene: React.FC = () => {
@@ -35,9 +35,9 @@ export const UsageScene: React.FC = () => {
 				background: 'linear-gradient(90deg, #a78bfa, #22d3ee)',
 				WebkitBackgroundClip: 'text',
 				WebkitTextFillColor: 'transparent',
-			}}>Getting Started</div>
+			}}>开始使用</div>
 			<div style={{fontSize: 26, color: '#94a3b8', marginBottom: 50}}>
-				Everything controlled from the command line.
+				一切都通过命令行控制。
 			</div>
 
 			<div style={{
@@ -46,7 +46,7 @@ export const UsageScene: React.FC = () => {
 				gap: 16,
 			}}>
 				{commands.map((c, i) => {
-					const s = spring({frame: frame - (i * 12 + 10), fps, config: {damping: 200}});
+					const s = spring({frame: frame - (i * 24 + 20), fps, config: {damping: 200}});
 					return (
 						<div key={c.cmd} style={{
 							opacity: s,

@@ -24,22 +24,22 @@ export const HermesAgentVideo: React.FC = () => {
 	return (
 		<AbsoluteFill style={{background: '#0b0f1a'}}>
 			<Series>
-				<Series.Sequence durationInFrames={150}>
+				<Series.Sequence durationInFrames={300}>
 					<IntroScene />
 				</Series.Sequence>
-				<Series.Sequence durationInFrames={210}>
+				<Series.Sequence durationInFrames={420}>
 					<FeaturesScene />
 				</Series.Sequence>
-				<Series.Sequence durationInFrames={180}>
+				<Series.Sequence durationInFrames={360}>
 					<InstallScene />
 				</Series.Sequence>
-				<Series.Sequence durationInFrames={180}>
+				<Series.Sequence durationInFrames={360}>
 					<UsageScene />
 				</Series.Sequence>
-				<Series.Sequence durationInFrames={120}>
+				<Series.Sequence durationInFrames={240}>
 					<PlatformsScene />
 				</Series.Sequence>
-				<Series.Sequence durationInFrames={60}>
+				<Series.Sequence durationInFrames={120}>
 					<OutroScene />
 				</Series.Sequence>
 			</Series>

@@ -8,12 +8,12 @@ import {
 } from 'remotion';
 
 const features = [
-	{icon: '☤', title: 'Closed Learning Loop', desc: 'Agent-curated memory with periodic nudges. Creates skills from experience.'},
-	{icon: '⚡', title: 'Any Model You Want', desc: 'Nous Portal, OpenRouter (200+), NovitaAI, Nemotron, GLM, Kimi, HuggingFace, OpenAI.'},
-	{icon: '💬', title: 'Multi-Platform Gateway', desc: 'Telegram, Discord, Slack, WhatsApp, Signal, Email, CLI — all from one process.'},
-	{icon: '🛠', title: '40+ Built-in Tools', desc: 'Shell, files, browser, image gen, TTS, MCP servers. Switch with `/model` — no code changes.'},
-	{icon: '📅', title: 'Scheduled Automations', desc: 'Built-in cron scheduler. Daily reports, nightly backups, weekly audits in natural language.'},
-	{icon: '🚀', title: 'Runs Anywhere', desc: '$5 VPS, GPU cluster, Docker, SSH, Singularity, Modal, Daytona — serverless hibernation.'},
+	{icon: '☤', title: '闭环学习系统', desc: '智能体自主管理记忆，定期回顾，从经验中自动创建技能。'},
+	{icon: '⚡', title: '支持任意模型', desc: 'Nous Portal、OpenRouter (200+模型)、NovitaAI、Nemotron、GLM、Kimi、HuggingFace、OpenAI。'},
+	{icon: '💬', title: '多平台网关', desc: 'Telegram、Discord、Slack、WhatsApp、Signal、邮箱、命令行 — 统一进程管理。'},
+	{icon: '🛠', title: '40+ 内置工具', desc: 'Shell、文件操作、浏览器、图片生成、语音合成、MCP服务。使用 `/model` 切换，无需改代码。'},
+	{icon: '📅', title: '定时自动化', desc: '内置 cron 调度器。日报、夜备份、周审计 — 全部用自然语言配置。'},
+	{icon: '🚀', title: '随处运行', desc: '5美元 VPS、GPU集群、Docker、SSH、Singularity、Modal、Daytona — 闲置时几乎零成本。'},
 ];
 
 export const FeaturesScene: React.FC = () => {
@@ -34,9 +34,9 @@ export const FeaturesScene: React.FC = () => {
 				background: 'linear-gradient(90deg, #a78bfa, #22d3ee)',
 				WebkitBackgroundClip: 'text',
 				WebkitTextFillColor: 'transparent',
-			}}>Features</div>
+			}}>核心功能</div>
 			<div style={{fontSize: 30, color: '#94a3b8', marginBottom: 60}}>
-				Six reasons developers and researchers love Hermes Agent.
+				开发者和研究者喜爱 Hermes Agent 的六大理由。
 			</div>
 			<div style={{
 				display: 'grid',
@@ -44,7 +44,7 @@ export const FeaturesScene: React.FC = () => {
 				gap: 30,
 			}}>
 				{features.map((f, i) => {
-					const start = i * 20;
+					const start = i * 40;
 					const s = spring({frame: frame - start, fps, config: {damping: 200}});
 					return (
 						<div key={f.title} style={{

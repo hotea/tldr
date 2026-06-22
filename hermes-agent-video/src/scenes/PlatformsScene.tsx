@@ -17,7 +17,7 @@ export const PlatformsScene: React.FC = () => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 
-	const titleIn = spring({frame: frame - 5, fps, config: {damping: 200}});
+	const titleIn = spring({frame: frame - 10, fps, config: {damping: 200}});
 
 	return (
 		<AbsoluteFill style={{
@@ -34,9 +34,9 @@ export const PlatformsScene: React.FC = () => {
 				background: 'linear-gradient(90deg, #a78bfa, #22d3ee)',
 				WebkitBackgroundClip: 'text',
 				WebkitTextFillColor: 'transparent',
-			}}>Run Anywhere</div>
+			}}>随处运行</div>
 			<div style={{fontSize: 26, color: '#94a3b8', marginBottom: 50, opacity: titleIn}}>
-				Six terminal backends · six messaging platforms · any model.
+				六种终端后端 · 六种消息平台 · 任意模型。
 			</div>
 
 			<div style={{
@@ -45,7 +45,7 @@ export const PlatformsScene: React.FC = () => {
 				gap: 20,
 			}}>
 				{platforms.map((p, i) => {
-					const s = spring({frame: frame - (i * 5 + 10), fps, config: {damping: 200}});
+					const s = spring({frame: frame - (i * 10 + 20), fps, config: {damping: 200}});
 					return (
 						<div key={p} style={{
 							opacity: s,

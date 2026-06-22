@@ -18,10 +18,10 @@ export const InstallScene: React.FC = () => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 
-	const titleIn = spring({frame: frame - 5, fps, config: {damping: 200}});
-	const code1In = spring({frame: frame - 30, fps, config: {damping: 200}});
-	const code2In = spring({frame: frame - 60, fps, config: {damping: 200}});
-	const stepsIn = spring({frame: frame - 90, fps, config: {damping: 200}});
+	const titleIn = spring({frame: frame - 10, fps, config: {damping: 200}});
+	const code1In = spring({frame: frame - 60, fps, config: {damping: 200}});
+	const code2In = spring({frame: frame - 120, fps, config: {damping: 200}});
+	const stepsIn = spring({frame: frame - 180, fps, config: {damping: 200}});
 
 	return (
 		<AbsoluteFill style={{
@@ -39,14 +39,14 @@ export const InstallScene: React.FC = () => {
 				background: 'linear-gradient(90deg, #a78bfa, #22d3ee)',
 				WebkitBackgroundClip: 'text',
 				WebkitTextFillColor: 'transparent',
-			}}>Quick Install</div>
+			}}>快速安装</div>
 			<div style={{
 				opacity: titleIn,
 				fontSize: 26,
 				color: '#94a3b8',
 				marginBottom: 50,
 				fontFamily: 'system-ui, sans-serif',
-			}}>Two minutes from zero to your first conversation.</div>
+			}}>两分钟从零开始第一次对话。</div>
 
 			<div style={{
 				opacity: code1In,
@@ -104,7 +104,7 @@ export const InstallScene: React.FC = () => {
 					marginBottom: 16,
 					fontFamily: 'system-ui, sans-serif',
 					fontWeight: 600,
-				}}>After install — start chatting in seconds</div>
+				}}>安装后 — 几秒钟开始聊天</div>
 				<div style={{
 					display: 'flex',
 					gap: 20,
@@ -119,7 +119,7 @@ export const InstallScene: React.FC = () => {
 							color: '#fcd34d',
 							flex: 1,
 						}}>
-							<div style={{fontSize: 18, color: '#64748b', marginBottom: 8, fontFamily: 'system-ui, sans-serif'}}>Step {i + 1}</div>
+							<div style={{fontSize: 18, color: '#64748b', marginBottom: 8, fontFamily: 'system-ui, sans-serif'}}>步骤 {i + 1}</div>
 							{cmd}
 						</div>
 					))}
