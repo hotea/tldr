@@ -1,18 +1,7 @@
 import {
-	interpolate,
-	spring,
-	useCurrentFrame,
-	useVideoConfig,
 	AbsoluteFill,
-	Sequence,
 	Series,
 } from 'remotion';
-import {
-	linearTiming,
-	TransitionSeries,
-} from '@remotion/transitions';
-import {fade} from '@remotion/transitions/fade';
-import {wipe} from '@remotion/transitions/wipe';
 import {IntroScene} from './scenes/IntroScene';
 import {FeaturesScene} from './scenes/FeaturesScene';
 import {InstallScene} from './scenes/InstallScene';
@@ -20,27 +9,30 @@ import {UsageScene} from './scenes/UsageScene';
 import {PlatformsScene} from './scenes/PlatformsScene';
 import {OutroScene} from './scenes/OutroScene';
 
+// Use system-installed Noto Sans CJK SC font (fonts-noto-cjk package)
+const FONT_FAMILY = '"Noto Sans CJK SC", "Noto Sans SC", sans-serif';
+
 export const HermesAgentVideo: React.FC = () => {
 	return (
-		<AbsoluteFill style={{background: '#0b0f1a', fontFamily: 'Noto Sans SC, sans-serif'}}>
+		<AbsoluteFill style={{background: '#0b0f1a', fontFamily: FONT_FAMILY}}>
 			<Series>
 				<Series.Sequence durationInFrames={300}>
-					<IntroScene />
+					<IntroScene fontFamily={FONT_FAMILY} />
 				</Series.Sequence>
 				<Series.Sequence durationInFrames={420}>
-					<FeaturesScene />
+					<FeaturesScene fontFamily={FONT_FAMILY} />
 				</Series.Sequence>
 				<Series.Sequence durationInFrames={360}>
-					<InstallScene />
+					<InstallScene fontFamily={FONT_FAMILY} />
 				</Series.Sequence>
 				<Series.Sequence durationInFrames={360}>
-					<UsageScene />
+					<UsageScene fontFamily={FONT_FAMILY} />
 				</Series.Sequence>
 				<Series.Sequence durationInFrames={240}>
-					<PlatformsScene />
+					<PlatformsScene fontFamily={FONT_FAMILY} />
 				</Series.Sequence>
 				<Series.Sequence durationInFrames={120}>
-					<OutroScene />
+					<OutroScene fontFamily={FONT_FAMILY} />
 				</Series.Sequence>
 			</Series>
 		</AbsoluteFill>

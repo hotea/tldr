@@ -4,19 +4,18 @@ import {
 	useCurrentFrame,
 	useVideoConfig,
 	AbsoluteFill,
-	Sequence,
 } from 'remotion';
 
 const features = [
 	{icon: '☤', title: '闭环学习系统', desc: '智能体自主管理记忆，定期回顾，从经验中自动创建技能。'},
 	{icon: '⚡', title: '支持任意模型', desc: 'Nous Portal、OpenRouter (200+模型)、NovitaAI、Nemotron、GLM、Kimi、HuggingFace、OpenAI。'},
 	{icon: '💬', title: '多平台网关', desc: 'Telegram、Discord、Slack、WhatsApp、Signal、邮箱、命令行 — 统一进程管理。'},
-	{icon: '🛠', title: '40+ 内置工具', desc: 'Shell、文件操作、浏览器、图片生成、语音合成、MCP服务。使用 `/model` 切换，无需改代码。'},
+	{icon: '🛠', title: '40+ 内置工具', desc: 'Shell、文件操作、浏览器、图片生成、语音合成、MCP服务。使用 /model 切换，无需改代码。'},
 	{icon: '📅', title: '定时自动化', desc: '内置 cron 调度器。日报、夜备份、周审计 — 全部用自然语言配置。'},
 	{icon: '🚀', title: '随处运行', desc: '5美元 VPS、GPU集群、Docker、SSH、Singularity、Modal、Daytona — 闲置时几乎零成本。'},
 ];
 
-export const FeaturesScene: React.FC = () => {
+export const FeaturesScene: React.FC<{fontFamily: string}> = ({fontFamily}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 
@@ -25,7 +24,7 @@ export const FeaturesScene: React.FC = () => {
 			background: 'linear-gradient(135deg, #0b0f1a 0%, #131a2e 100%)',
 			padding: 80,
 			color: 'white',
-			fontFamily: 'Noto Sans SC, system-ui, -apple-system, sans-serif',
+			fontFamily,
 		}}>
 			<div style={{
 				fontSize: 72,

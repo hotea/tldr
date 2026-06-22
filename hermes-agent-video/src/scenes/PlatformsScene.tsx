@@ -8,12 +8,12 @@ import {
 
 const platforms = [
 	'Linux', 'macOS', 'WSL2', 'Termux',
-	'Windows (native)', 'Docker', 'SSH', 'Singularity',
+	'Windows', 'Docker', 'SSH', 'Singularity',
 	'Modal', 'Daytona',
 	'Telegram', 'Discord', 'Slack', 'WhatsApp', 'Signal', 'Email',
 ];
 
-export const PlatformsScene: React.FC = () => {
+export const PlatformsScene: React.FC<{fontFamily: string}> = ({fontFamily}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 
@@ -24,7 +24,7 @@ export const PlatformsScene: React.FC = () => {
 			background: 'linear-gradient(135deg, #1a1033 0%, #0b0f1a 100%)',
 			padding: 80,
 			color: 'white',
-			fontFamily: 'Noto Sans SC, system-ui, -apple-system, sans-serif',
+			fontFamily,
 		}}>
 			<div style={{
 				opacity: titleIn,

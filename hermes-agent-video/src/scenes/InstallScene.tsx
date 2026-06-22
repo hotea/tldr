@@ -14,7 +14,7 @@ const afterInstall = [
 	'hermes setup --portal',
 ];
 
-export const InstallScene: React.FC = () => {
+export const InstallScene: React.FC<{fontFamily: string}> = ({fontFamily}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 
@@ -28,14 +28,13 @@ export const InstallScene: React.FC = () => {
 			background: 'linear-gradient(180deg, #0b0f1a 0%, #1a1033 100%)',
 			padding: 80,
 			color: 'white',
-			fontFamily: 'Noto Sans SC, ui-monospace, SFMono-Regular, Menlo, monospace',
+			fontFamily,
 		}}>
 			<div style={{
 				opacity: titleIn,
 				fontSize: 72,
 				fontWeight: 800,
 				marginBottom: 10,
-				fontFamily: 'system-ui, sans-serif',
 				background: 'linear-gradient(90deg, #a78bfa, #22d3ee)',
 				WebkitBackgroundClip: 'text',
 				WebkitTextFillColor: 'transparent',
@@ -45,7 +44,6 @@ export const InstallScene: React.FC = () => {
 				fontSize: 26,
 				color: '#94a3b8',
 				marginBottom: 50,
-				fontFamily: 'system-ui, sans-serif',
 			}}>两分钟从零开始第一次对话。</div>
 
 			<div style={{
@@ -57,7 +55,6 @@ export const InstallScene: React.FC = () => {
 					fontSize: 24,
 					color: '#a78bfa',
 					marginBottom: 12,
-					fontFamily: 'system-ui, sans-serif',
 					fontWeight: 600,
 				}}>Linux · macOS · WSL2 · Termux</div>
 				<div style={{
@@ -67,6 +64,7 @@ export const InstallScene: React.FC = () => {
 					padding: '28px 36px',
 					fontSize: 30,
 					color: '#86efac',
+					fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
 					boxShadow: '0 10px 40px rgba(99,102,241,0.2)',
 				}}>$ {unixInstall}</div>
 			</div>
@@ -80,9 +78,8 @@ export const InstallScene: React.FC = () => {
 					fontSize: 24,
 					color: '#a78bfa',
 					marginBottom: 12,
-					fontFamily: 'system-ui, sans-serif',
 					fontWeight: 600,
-				}}>Windows (PowerShell — native, no WSL required)</div>
+				}}>Windows (PowerShell)</div>
 				<div style={{
 					background: '#030712',
 					border: '1px solid #334155',
@@ -90,6 +87,7 @@ export const InstallScene: React.FC = () => {
 					padding: '28px 36px',
 					fontSize: 28,
 					color: '#86efac',
+					fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
 					boxShadow: '0 10px 40px rgba(99,102,241,0.2)',
 				}}>PS&gt; {winInstall}</div>
 			</div>
@@ -102,7 +100,6 @@ export const InstallScene: React.FC = () => {
 					fontSize: 24,
 					color: '#22d3ee',
 					marginBottom: 16,
-					fontFamily: 'system-ui, sans-serif',
 					fontWeight: 600,
 				}}>安装后 — 几秒钟开始聊天</div>
 				<div style={{
@@ -117,9 +114,10 @@ export const InstallScene: React.FC = () => {
 							padding: '22px 30px',
 							fontSize: 26,
 							color: '#fcd34d',
+							fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
 							flex: 1,
 						}}>
-							<div style={{fontSize: 18, color: '#64748b', marginBottom: 8, fontFamily: 'system-ui, sans-serif'}}>步骤 {i + 1}</div>
+							<div style={{fontSize: 18, color: '#64748b', marginBottom: 8}}>步骤 {i + 1}</div>
 							{cmd}
 						</div>
 					))}

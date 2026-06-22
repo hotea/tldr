@@ -12,12 +12,12 @@ const commands = [
 	{cmd: 'hermes tools', desc: '启用或禁用工具集。'},
 	{cmd: 'hermes gateway', desc: '启动消息网关 (Telegram、Discord、Slack...)。'},
 	{cmd: 'hermes setup', desc: '运行完整设置向导 — 配置所有内容。'},
-	{cmd: 'hermes setup --portal', desc: '一键命令。Nous Portal 提供模型+网页搜索+图片生成+语音合成+云端浏览器。'},
+	{cmd: 'hermes setup --portal', desc: '一键命令。Nous Portal 提供模型+搜索+图片+语音+浏览器。'},
 	{cmd: 'hermes update', desc: '更新到最新版本。'},
 	{cmd: 'hermes doctor', desc: '诊断问题并验证安装。'},
 ];
 
-export const UsageScene: React.FC = () => {
+export const UsageScene: React.FC<{fontFamily: string}> = ({fontFamily}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 
@@ -26,7 +26,7 @@ export const UsageScene: React.FC = () => {
 			background: 'linear-gradient(180deg, #0b0f1a 0%, #0f172a 100%)',
 			padding: 80,
 			color: 'white',
-			fontFamily: 'Noto Sans SC, system-ui, -apple-system, sans-serif',
+			fontFamily,
 		}}>
 			<div style={{
 				fontSize: 72,

@@ -6,7 +6,7 @@ import {
 	AbsoluteFill,
 } from 'remotion';
 
-export const OutroScene: React.FC = () => {
+export const OutroScene: React.FC<{fontFamily: string}> = ({fontFamily}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 
@@ -19,7 +19,7 @@ export const OutroScene: React.FC = () => {
 			alignItems: 'center',
 			flexDirection: 'column',
 			color: 'white',
-			fontFamily: 'Noto Sans SC, system-ui, -apple-system, sans-serif',
+			fontFamily,
 		}}>
 			<div style={{
 				opacity: titleIn,

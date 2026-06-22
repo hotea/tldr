@@ -6,7 +6,7 @@ import {
 	AbsoluteFill,
 } from 'remotion';
 
-export const IntroScene: React.FC = () => {
+export const IntroScene: React.FC<{fontFamily: string}> = ({fontFamily}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 
@@ -24,7 +24,7 @@ export const IntroScene: React.FC = () => {
 			alignItems: 'center',
 			flexDirection: 'column',
 			color: 'white',
-			fontFamily: 'Noto Sans SC, system-ui, -apple-system, sans-serif',
+			fontFamily,
 		}}>
 			<div style={{
 				transform: `translateY(${interpolate(titleIn, [0, 1], [30, 0])}px)`,
